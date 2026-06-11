@@ -1,0 +1,64 @@
+:root {
+    --brand: #2563eb;
+    --brand-dark: #1d4ed8;
+    --soft: #eff6ff;
+}
+
+body {
+    background: #f8fafc;
+    color: #0f172a;
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 55%, #38bdf8 100%);
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.18);
+}
+
+.app-card {
+    border: 0;
+    border-radius: 1.25rem;
+    box-shadow: 0 14px 40px rgba(15, 23, 42, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.app-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+}
+
+.card-title {
+    font-weight: 700;
+}
+
+.btn-primary {
+    background: var(--brand);
+    border-color: var(--brand);
+}
+
+.btn-primary:hover {
+    background: var(--brand-dark);
+    border-color: var(--brand-dark);
+}
+
+.table thead th {
+    background: #0f172a;
+    color: #fff;
+    border-bottom: 0;
+    font-weight: 600;
+}
+
+.table-hover tbody tr:hover {
+    background: var(--soft);
+}
+
+.badge {
+    font-weight: 600;
+    padding: 0.45rem 0.7rem;
+}
+
+.alert {
+    border: 0;
+    border-radius: 1rem;
+}
